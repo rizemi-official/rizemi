@@ -86,13 +86,16 @@
 
     <div class="top-sp">
         <a href="#detail-sp">INFO</a>
+        
         <div class="top-nav-item">
-            <span class="balloon-speech-small">分野希望調査中!</span>
+          <!--  
+            <span class="balloon-speech-small">分野希望調査中!</span> 
+        -->
             <a href="#zemi-sp">ゼミ班</a>
         </div>
         <a href="#event-sp">EVENT</a>
     </div>
-    
+
     <table class="detail-sp" id="detail-sp">
         <caption>INFORMATION</caption>
         <tbody>
@@ -126,18 +129,32 @@
     
         <section class="zemi-sp">
             <div style="padding: 1rem 0; text-align: center;">
+            <!--希望調査中はこちらを使用
                 <p style="font-size: 1rem; line-height: 2; color: #222222; margin-bottom: 0.5rem;">
                     りゼミ7thは、現在希望分野を募集中です！<br>これまでに提案された分野はこちらです。<br>
                     <span style="font-size: 0.9em;">(自動集計中)</span>
                 </p>
+            -->
+        <!-- 締め切り後はこちらを使用 -->  
+           <p style="font-size: 1rem; line-height: 2; color: #222222; margin-bottom: 0.5rem;"> 
+               希望分野の募集を締め切りました！<br> 
+               たくさんのご回答ありがとうございました。<br> 
+               本募集開始までしばらくお待ちください。 
+           </p>  
+
+                
                 <p style="font-size: 0.85rem; line-height: 1.6; color: #555555; margin-top: 0; margin-bottom: 1rem;">
                     ※第1希望の人数が多い順に表示しています。<br>
                     ※原則4名以上でゼミ班成立ですが，班が多すぎる場合などは希望者の多い班が優先されます。
                 </p>
             </div>
 
+
+
             <div id="zemi-results-container"></div>
 
+<!--
+        
             <div style="background: rgba(140, 28, 40, 0.06); border: 1px dashed #8C1C28; padding: 15px; border-radius: 8px; margin-top: 20px; margin-bottom: 25px;">
                 <p style="margin: 0; font-size: 0.95rem; color: #222222; line-height: 1.6;">
                     希望調査フォームの送信によって参加が決定するものではございません。<br>また、合宿に参加せずオンラインでゼミに参加することもできますので、少しでも興味のある方は気軽にお答えください！
@@ -156,10 +173,13 @@
 
             <div id="proposal-form-area" style="display: none; padding-top: 2rem; border-top: 2px dashed #777;">
                 <div class="form-wrapper">
+            
 
 <div style="background: #FCF6F6; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #333; border-left: 4px solid #8C1C28;">
     <h3 style="margin-top: 0; margin-bottom: 10px; font-size: 1.1rem; color: #8C1C28; border-bottom: none; padding-bottom: 0;">今回の希望調査の方法</h3>
     <ol style="margin: 0; padding-left: 1.5rem; color: #222222; font-size: 0.95rem; line-height: 1.6;">
+
+    
         <li style="margin-bottom: 8px;"><strong style="color: #222222;">提案する（任意）</strong> <br>やりたいゼミ班を1つ提案できます。提案されたゼミは，このサイト上にリアルタイムで公開されます！</li>
         <li><strong style="color: #222222;">選んで投票（必須）</strong> <br>みんなの提案一覧の中から、参加したいゼミを選んでください。</li>
     </ol>
@@ -277,9 +297,12 @@
                     <button id="submit-form-btn" class="submit-btn" onclick="openGoogleForm()">入力内容を確認して送信画面へ進む</button>
                 </div>
             </div>
+            -->
         </section>
     </div>
 
+
+            
 <!--    <div id="zemi-sp">
         <div class="zemi-title-wrap" style="position: relative; max-width: 800px; width: 90%; margin: 0 auto;">
             <h2 class="zemi-title-sp" style="width: 100%; margin: 0;">ゼミ班</h2>
@@ -543,7 +566,8 @@
     <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
     <script type="text/javascript" src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
     <script type="text/javascript" src="slick/slick.min.js"></script>
-    
+
+
     <script>
         $(document).ready(function(){
             $('.your-class').slick({
@@ -582,5 +606,6 @@
             document.getElementById("input-genre").value = selectedGenres.join(", ");
         }
     </script>
+            
 </body>
 </html>
